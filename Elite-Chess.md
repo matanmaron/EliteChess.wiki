@@ -1,3 +1,7 @@
+# **Play Now**
+https://matanmaron.itch.io/elitechess
+
+# **Elite Chess**
 ![image](https://github.com/matanmaron/EliteChess/assets/38442407/5e572167-551d-4d4f-9a48-2ee65b74dcc2)
 
 Elite Chess is a unique 2D chess game developed by Matan Maron using the Unity game engine. With a twist on the traditional chess format, Elite Chess offers a dynamic and engaging multiplayer experience where 2 to 4 players compete against each other from four corners of the board. The game introduces strategic elements and closing borders to prevent prolonged matches and enhance the intensity of gameplay.
@@ -22,7 +26,6 @@ Elite Chess stands as a testament to Matan Maron's creativity and innovation in 
 
 # **References**
 Maron, Matan. (2021). "Elite Chess" | 
-https://matanmaron.itch.io/elitechess | 
 https://matanmaron.wixsite.com/home
 
 # **Category**
